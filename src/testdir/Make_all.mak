@@ -48,6 +48,7 @@ TEST_VIM9 = \
 	test_vim9_expr \
 	test_vim9_fails \
 	test_vim9_func \
+	test_vim9_generics \
 	test_vim9_import \
 	test_vim9_python3 \
 	test_vim9_script \
@@ -63,6 +64,7 @@ TEST_VIM9_RES = \
 	test_vim9_expr.res \
 	test_vim9_fails.res \
 	test_vim9_func.res \
+	test_vim9_generics.res \
 	test_vim9_import.res \
 	test_vim9_python3.res \
 	test_vim9_script.res \
@@ -102,6 +104,7 @@ NEW_TESTS = \
 	test_cindent \
 	test_cjk_linebreak \
 	test_clientserver \
+	test_clipmethod \
 	test_close_count \
 	test_cmd_lists \
 	test_cmdline \
@@ -239,11 +242,18 @@ NEW_TESTS = \
 	test_partial \
 	test_paste \
 	test_perl \
+	test_plugin_comment \
 	test_plugin_glvs \
+	test_plugin_helpcurwin \
+	test_plugin_helptoc \
 	test_plugin_man \
 	test_plugin_matchparen \
+	test_plugin_netrw \
+	test_plugin_osc52 \
+	test_plugin_tar \
 	test_plugin_termdebug \
 	test_plugin_tohtml \
+	test_plugin_tutor \
 	test_plugin_zip \
 	test_plus_arg_edit \
 	test_popup \
@@ -309,6 +319,7 @@ NEW_TESTS = \
 	test_tab \
 	test_tabline \
 	test_tabpage \
+	test_tabpanel \
 	test_tagcase \
 	test_tagfunc \
 	test_tagjump \
@@ -326,7 +337,9 @@ NEW_TESTS = \
 	test_timers \
 	test_true_false \
 	test_trycatch \
+	test_tuple \
 	test_undo \
+	test_uniq \
 	test_unlet \
 	test_user_func \
 	test_usercommands \
@@ -339,6 +352,7 @@ NEW_TESTS = \
 	test_vimscript \
 	test_virtualedit \
 	test_visual \
+	test_wayland \
 	test_winbar \
 	test_winbuf_close \
 	test_window_cmd \
@@ -383,6 +397,7 @@ NEW_TESTS_RES = \
 	test_cindent.res \
 	test_cjk_linebreak.res \
 	test_clientserver.res \
+	test_clipmethod.res \
 	test_close_count.res \
 	test_cmd_lists.res \
 	test_cmdline.res \
@@ -432,6 +447,7 @@ NEW_TESTS_RES = \
 	test_float_func.res \
 	test_fnameescape.res \
 	test_fold.res \
+	test_format.res \
 	test_functions.res \
 	test_function_lists.res \
 	test_getcwd.res \
@@ -502,11 +518,18 @@ NEW_TESTS_RES = \
 	test_partial.res \
 	test_paste.res \
 	test_perl.res \
+	test_plugin_comment.res \
 	test_plugin_glvs.res \
+	test_plugin_helpcurwin.res \
+	test_plugin_helptoc.res \
 	test_plugin_man.res \
 	test_plugin_matchparen.res \
+	test_plugin_netrw.res \
+	test_plugin_osc52.res \
+	test_plugin_tar.res \
 	test_plugin_termdebug.res \
 	test_plugin_tohtml.res \
+	test_plugin_tutor.res \
 	test_plugin_zip.res \
 	test_plus_arg_edit.res \
 	test_popup.res \
@@ -561,6 +584,7 @@ NEW_TESTS_RES = \
 	test_system.res \
 	test_tab.res \
 	test_tabpage.res \
+	test_tabpanel.res \
 	test_tagjump.res \
 	test_taglist.res \
 	test_tcl.res \
@@ -576,7 +600,9 @@ NEW_TESTS_RES = \
 	test_timers.res \
 	test_true_false.res \
 	test_trycatch.res \
+	test_tuple.res \
 	test_undo.res \
+	test_uniq.res \
 	test_user_func.res \
 	test_usercommands.res \
 	test_vartabs.res \
@@ -585,6 +611,7 @@ NEW_TESTS_RES = \
 	test_vimscript.res \
 	test_virtualedit.res \
 	test_visual.res \
+	test_wayland.res \
 	test_winbar.res \
 	test_winbuf_close.res \
 	test_window_cmd.res \

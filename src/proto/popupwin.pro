@@ -65,6 +65,7 @@ int popup_create_preview_window(int info);
 void popup_close_preview(void);
 void popup_hide_info(void);
 void popup_close_info(void);
+int popup_overlaps_cmdline(void);
 win_T *popup_get_message_win(void);
 void popup_show_message_win(void);
 int popup_message_win_visible(void);
@@ -74,6 +75,4 @@ void end_echowindow(void);
 int popup_win_closed(win_T *win);
 void popup_set_title(win_T *wp);
 void popup_update_preview_title(void);
-int popup_overlaps_cmdline(void);
-
 /* vim: set ft=c : */
